@@ -1,0 +1,4 @@
+<launch>
+  <!-- loads depth camera .yaml -->
+  <rosparam file="$(find openmanipulator_safe_moveit_v2)/config/sensors_rgbd.yaml"/>
+</launch>

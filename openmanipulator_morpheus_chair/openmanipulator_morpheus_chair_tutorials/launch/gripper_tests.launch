@@ -1,0 +1,17 @@
+<launch>
+
+     <arg name="movement_speed" default="0.1"/>
+
+     <group ns="safe">
+
+          <node name="gripper_tests_openmanipulator_node"
+          pkg="openmanipulator_morpheus_chair_tutorials"
+          type="gripper_tests_openmanipulator.py"
+               required="true"
+               output="screen"
+               args="$(arg movement_speed)">
+          </node>
+
+     </group>
+
+ </launch>

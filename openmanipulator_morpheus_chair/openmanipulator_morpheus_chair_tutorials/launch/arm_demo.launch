@@ -1,0 +1,11 @@
+<launch>
+
+    <arg name="movement_speed" default="10.0"/>
+
+    <group ns="safe">
+
+        <node name="arm_demo_node" pkg="openmanipulator_morpheus_chair_tutorials" type="demo.py" required="true" output="screen" args="$(arg movement_speed)"/>
+
+    </group>
+
+</launch>

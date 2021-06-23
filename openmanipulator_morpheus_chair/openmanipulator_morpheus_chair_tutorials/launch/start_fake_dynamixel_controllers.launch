@@ -1,0 +1,11 @@
+<launch>
+  <group ns="safe">
+    <!-- Run a python script to the send a service call to gazebo_ros to spawn a URDF robot -->
+    <node name="run_traj_control_node" 
+          pkg="openmanipulator_trajectory_controller"
+          type="run_traj_control"
+          respawn="false"
+          output="screen"
+          args=""/>
+  </group>
+</launch>

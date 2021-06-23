@@ -1,0 +1,8 @@
+<launch>
+  <node name="run_traj_control_node" 
+    pkg="openmanipulator_trajectory_controller"
+    type="run_traj_control"
+    respawn="false"
+    output="screen"
+    args=""/>
+</launch>

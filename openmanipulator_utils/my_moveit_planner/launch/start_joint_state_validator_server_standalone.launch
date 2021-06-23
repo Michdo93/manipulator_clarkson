@@ -1,0 +1,14 @@
+<launch>
+
+  <group ns="safe">
+
+    <node name="joint_state_validator_server_node"
+            pkg="my_moveit_planner"
+            type="joint_state_validator_server.py"
+            respawn="false"
+            output="screen">
+    </node>
+
+  </group>
+
+</launch>

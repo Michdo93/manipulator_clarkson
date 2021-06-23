@@ -1,0 +1,8 @@
+horizontal_tolerance_degrees: 10.0
+margin_above_surface: 0.025
+max_point_distance: 0.015
+cluster_distance: 0.01
+min_cluster_size: 100
+max_cluster_size: 5000
+min_surface_size: 5000
+min_surface_exploration_iteration: 1000

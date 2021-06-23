@@ -1,0 +1,13 @@
+<launch>
+
+    <!-- Start Moveit Client Watcher -->
+    <node name="move_group_watcher" 
+          pkg="openmanipulator_safe_moveit"
+          type="moveit_client.py"
+          respawn="false"
+          output="screen"
+          args="">
+    </node>
+
+
+</launch>

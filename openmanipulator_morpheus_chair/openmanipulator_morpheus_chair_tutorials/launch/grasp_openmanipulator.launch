@@ -1,0 +1,17 @@
+<launch>
+
+     <arg name="movement_speed" default="2.0"/>
+
+     <group ns="safe">
+
+          <node name="grasp_openmanipulator_node"
+          pkg="openmanipulator_morpheus_chair_tutorials"
+          type="grasp_openmanipulator.py"
+               required="true"
+               output="screen"
+               args="$(arg movement_speed)">
+          </node>
+
+     </group>
+
+ </launch>

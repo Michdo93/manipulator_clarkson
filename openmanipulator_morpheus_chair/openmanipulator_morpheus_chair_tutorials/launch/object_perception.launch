@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<launch>
+
+    <!-- Load object detection parameters -->
+    <rosparam file="$(find openmanipulator_morpheus_chair_tutorials)/config/object_detect.yaml" command="load"/>
+
+    <node name="surface_perception_node" pkg="surface_perception" type="demo" output="screen" args="base_link">
+        <remap from="cloud_in" to="/camera/depth_registered/points"/>
+    </node>
+</launch>

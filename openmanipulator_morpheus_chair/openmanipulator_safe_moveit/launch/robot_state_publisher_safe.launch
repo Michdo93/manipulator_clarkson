@@ -1,0 +1,9 @@
+  <launch>
+   <!-- Load the urdf into the parameter server. -->
+   <!-- <param name="my_robot_description" textfile="$(find mypackage)/urdf/robotmodel.xml"/>
+     -->
+   <node pkg="robot_state_publisher" type="robot_state_publisher" name="rob_st_pub" >
+      <remap from="robot_description" to="/safe/robot_description" />
+      <remap from="joint_states" to="/safe/joint_states" />
+    </node>
+  </launch>

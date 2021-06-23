@@ -1,0 +1,4 @@
+sensor_msgs/JointState joint_states_data       # Joints states to be validated
+---
+bool valid         # States if the requested JointStates are valid
+string status_message # Used to give details

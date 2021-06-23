@@ -1,0 +1,11 @@
+<launch>
+
+  <group ns="safe">
+
+    <include file="$(find openmanipulator_safe_moveit_v2)/launch/moveit_rviz.launch">
+      <arg name="rviz_config" value="true"/>
+    </include>
+
+  </group>
+
+</launch>
